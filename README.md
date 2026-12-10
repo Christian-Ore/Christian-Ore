@@ -2,7 +2,7 @@
 
 <sub>INGENIERÍA INFORMÁTICA · UNFV · LIMA, PE 🇵🇪</sub>
 
-# 👋 Christian Ore
+# 🐒 Christian Ore
 
 **Aspiring Data Engineer**  
 Construyo pipelines de datos auditables: ingesta desde fuentes reales, *data quality gates*, modelamiento dimensional y orquestación con CI/CD.
